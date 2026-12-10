@@ -1,0 +1,20 @@
+{
+  "name": "mini_swe_agent",
+  "package": "mini-swe-agent",
+  "version": "1.0.0",
+  "title": "مكتبة minisweagent للغة APL",
+  "description": "مكتبة minisweagent للغة APL. كلمات عربية للغة APL تلف حزمة minisweagent.",
+  "entry": "mini_swe_agent_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mini-swe-agent"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mini_swe_agent"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mini_swe_agent"
+}
