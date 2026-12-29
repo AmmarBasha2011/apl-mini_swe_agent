@@ -1,3 +1,5 @@
+Last updated: 2026-12-10
+
 # مكتبة mini_swe_agent للغة APL
 
 مكتبة minisweagent للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `minisweagent`.
